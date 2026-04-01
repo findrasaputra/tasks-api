@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Environment — copy .env.example and fill in your own values
+.env
+.env.*
+!.env.example
+
+# Coverage reports
+coverage/
+
+# macOS
+.DS_Store
+
+# Editors
+.idea/
+.vscode/
